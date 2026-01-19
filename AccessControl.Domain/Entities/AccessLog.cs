@@ -7,12 +7,21 @@ using System.Threading.Tasks;
 
 namespace AccessControl.Domain.Entities
 {
-    public class AccessLog
+    public class AccessLog: BaseEntity
     {
-        public int Id { get; set; }
         public Guid VisitaId { get; set; }
         public Guid PerformedBy { get; set; }
         public string Action { get; set; }
-        public DateTime Timestamp { get; set; }
+        public DateTime OccuredAt { get; set; }
+
+        protected AccessLog() { }
+
+        public AccessLog(Guid visitaId, Guid performedBy, string action, DateTime occuredAt)
+        {
+            VisitaId = visitaId;
+            PerformedBy = performedBy;
+            Action = action;
+            OccuredAt = occuredAt;
+        }
     }
 }

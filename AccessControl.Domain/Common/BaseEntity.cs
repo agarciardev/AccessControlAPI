@@ -14,15 +14,20 @@ namespace AccessControl.Domain.Common
         /// <summary>
         /// Identificador único de la entidad.
         /// </summary>
-        public Guid Id { get; set; } = Guid.NewGuid();
+        public Guid Id { get; protected set; } = Guid.NewGuid();
         /// <summary>
         /// Fecha y hora de creación.
         /// </summary>
-        public DateTime CreatedAt { get; set; }
+        public DateTime CreatedAt { get; protected set; }
         /// <summary>
         /// Fecha y hora de la última actualización.
         /// </summary>
-        public DateTime? ActivityDate { get; set; }
+        public DateTime? ActivityDate { get; protected set; }
+
+        protected void Touch()
+        {
+            ActivityDate = DateTime.UtcNow;
+        }
 
     }
 }

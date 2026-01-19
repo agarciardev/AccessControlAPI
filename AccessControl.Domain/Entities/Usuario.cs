@@ -14,5 +14,19 @@ namespace AccessControl.Domain.Entities
         public string PasswordHash { get; set; }
         public UserRole Role { get; set; }
 
+        protected Usuario() { }
+
+        public Usuario(string email, string passwordHash, UserRole role)
+        {
+            Email = email;
+            PasswordHash = passwordHash;
+            Role = role;
+        }
+
+        public void ChangeRole(UserRole role)
+        {
+            Role = role;
+            Touch();
+        }
     }
 }
