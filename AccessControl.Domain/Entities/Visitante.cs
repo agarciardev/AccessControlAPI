@@ -11,7 +11,7 @@ namespace AccessControl.Domain.Entities
         public string Telephone { get; set; }
         public string Email { get; set; }
 
-        protected Visitante() { }
+        public Visitante() { }
 
         public Visitante(string name, string lastName, string identityDocument, string telephone, string email)
         {
