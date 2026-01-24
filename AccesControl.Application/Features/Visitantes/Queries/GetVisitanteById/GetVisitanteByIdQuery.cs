@@ -1,12 +1,11 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿using AccessControl.Application.DTOs;
+using ErrorOr;
+using MediatR;
 
 namespace AccessControl.Application.Features.Visitantes.Queries.GetVisitanteById
 {
-    internal class GetVisitanteByIdQuery
-    {
-    }
+  public record GetVisitanteByIdQuery(
+      Guid Id
+      ):IRequest<ErrorOr<VisitanteDTO>>;
+
 }

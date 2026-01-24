@@ -1,12 +1,9 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿using AccessControl.Application.DTOs;
+using ErrorOr;
+using MediatR;
+
 
 namespace AccessControl.Application.Features.AccesLog.Queries.GetAccessLogByVisita
 {
-    internal class GetAccessLogQuery
-    {
-    }
+    public record GetAccessLogQuery(Guid VisitaId) : IRequest<ErrorOr<IReadOnlyList<AccessLogDTO>>>;
 }

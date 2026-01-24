@@ -7,10 +7,6 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Compile Remove="Features\AccesLog\Commands\RegistrarAccessLog\RegistrarAccessLogCommand.cs" />
-  </ItemGroup>
-
-  <ItemGroup>
     <PackageReference Include="AutoMapper" Version="16.0.0" />
     <PackageReference Include="ErrorOr" Version="2.0.1" />
     <PackageReference Include="FluentValidation" Version="12.1.1" />
@@ -21,10 +17,6 @@
   <ItemGroup>
     <ProjectReference Include="..\AccessControl.Domain\AccessControl.Domain.csproj" />
     <ProjectReference Include="..\AccessControl.Infrastructure\AccessControl.Infrastructure.csproj" />
-  </ItemGroup>
-
-  <ItemGroup>
-    <None Include="Features\AccesLog\Commands\RegistrarAccessLog\RegistrarAccessLogCommand.cs" />
   </ItemGroup>
 
 </Project>

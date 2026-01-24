@@ -1,12 +1,8 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿using AccessControl.Application.DTOs;
+using ErrorOr;
+using MediatR;
 
 namespace AccessControl.Application.Features.Visitas.Queries.GetVisitasByHost
 {
-    internal class GetVisitasByHostQuery
-    {
-    }
+    public record GetVisitasByHostQuery(Guid HostId):IRequest<ErrorOr<IReadOnlyList<VisitaDTO>>>;
 }

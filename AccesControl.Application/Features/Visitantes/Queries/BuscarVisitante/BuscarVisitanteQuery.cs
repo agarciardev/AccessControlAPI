@@ -1,12 +1,10 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿using AccessControl.Application.DTOs;
+using ErrorOr;
+using MediatR;
+
 
 namespace AccessControl.Application.Features.Visitantes.Queries.BuscarVisitante
 {
-    internal class BuscarVisitanteQuery
-    {
-    }
+    public record BuscarVisitanteQuery(string parametro):IRequest<ErrorOr<VisitanteDTO>>;
+ 
 }

@@ -11,7 +11,7 @@ namespace AccessControl.Application.DTOs
         public Guid Id { get; set; }
         public Guid VisitaId { get; set; }
         public string Action { get; set; }
-        public string PerformedBy { get; set; }
+        public Guid PerformedBy { get; set; }
         public DateTime OccurredAt { get; set; }
     }
 }

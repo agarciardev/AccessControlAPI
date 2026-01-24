@@ -1,12 +1,11 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿using MediatR;
+using ErrorOr;
+using AccessControl.Application.DTOs;
 
 namespace AccessControl.Application.Features.Visitas.Queries.GetVisitasByDate
 {
-    internal class GetVisitasByDateQuery
-    {
-    }
+    public record GetVisitasByDateQuery(
+        DateTime fechaInicio, 
+        DateTime fechaFin
+        ):IRequest<ErrorOr<IReadOnlyList<VisitaDTO>>>;
 }
