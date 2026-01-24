@@ -14,9 +14,10 @@ namespace AccessControl.Application.Abstractions.Interfaces
         Task<IReadOnlyList<Visita>> GetVisitasByHost(Guid HostId);
         Task<IReadOnlyList<Visita>> GetVisitasByDate(DateTime FechaInicio, DateTime FechaFin);
         Task<bool> CrearVisitaAsync(Visita visita);
-        Task<bool> CancelarVisitaAsync(Guid Id);
-        Task<bool> CheckInVisitaAsync (Guid Id);
-        Task<bool> CheckOutVisitaAsync (Guid Id);
+        Task<bool> CancelarVisitaAsync(Visita visita);
+        Task<bool> CheckInVisitaAsync (Visita visita);
+        Task<bool> CheckOutVisitaAsync (Visita visita);
+        Task<bool> AprobarVisitaAsync (Visita visita);
         Task<bool> ReprogramarVisitaAsync (Visita visita);
     }
 }
