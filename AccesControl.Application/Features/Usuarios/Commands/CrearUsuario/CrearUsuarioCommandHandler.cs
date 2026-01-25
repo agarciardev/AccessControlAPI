@@ -5,7 +5,7 @@ using System.Text;
 using System.Threading.Tasks;
 using MediatR;
 using ErrorOr;
-using AccessControl.Application.Abstractions.Interfaces;
+using AccessControl.Application.Common.Interfaces;
 using AccessControl.Domain.Entities;
 
 namespace AccessControl.Application.Features.Usuarios.Commands.CrearUsuario

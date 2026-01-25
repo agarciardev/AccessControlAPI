@@ -6,7 +6,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
-using AccessControl.Application.Abstractions.Interfaces;
+using AccessControl.Application.Common.Interfaces;
 
 namespace AccessControl.Application.Features.Visitas.Queries.GetVisitas
 {

@@ -1,6 +1,6 @@
 ﻿using MediatR;
 using ErrorOr;
-using AccessControl.Application.Abstractions.Interfaces;
+using AccessControl.Application.Common.Interfaces;
 
 namespace AccessControl.Application.Features.Visitas.Commands.CheckInVisita
 {

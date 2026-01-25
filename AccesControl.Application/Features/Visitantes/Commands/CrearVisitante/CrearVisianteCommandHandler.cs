@@ -5,7 +5,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
-using AccessControl.Application.Abstractions.Interfaces;
+using AccessControl.Application.Common.Interfaces;
 using AccessControl.Domain.Entities;
 
 namespace AccessControl.Application.Features.Visitantes.Commands.CrearVisitante

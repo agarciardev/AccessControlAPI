@@ -6,7 +6,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
-using AccessControl.Application.Abstractions.Interfaces;
+using AccessControl.Application.Common.Interfaces;
 using AccessControl.Domain.Enums;
 
 namespace AccessControl.Application.Features.Visitas.Commands.CrearVisita

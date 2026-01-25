@@ -14,3 +14,5 @@ namespace AccessControl.Application.Features.Visitas.Commands.ReprogramarVisita
             DateTime EntryTime
        ):IRequest<ErrorOr<bool>>;
 }
+
+

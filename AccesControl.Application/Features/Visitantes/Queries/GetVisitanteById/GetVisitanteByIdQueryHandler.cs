@@ -1,4 +1,4 @@
-﻿using AccessControl.Application.Abstractions.Interfaces;
+﻿using AccessControl.Application.Common.Interfaces;
 using AccessControl.Application.DTOs;
 using ErrorOr;
 using MediatR;
